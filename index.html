@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas1 Course</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <!-- ===== HALAMAN 1: MAIN MENU SELAMAT DATANG ===== -->
+    <div id="halaman1">
+        <h1>SELAMAT DATANG</h1>
+        <p>Silakan Tekan Tombol Mulai Untuk Melanjutkan!</p>
+        <button onclick="keMenu()">Mulai</button>
+    </div>
+
+     <!-- ===== HALAMAN 2: SUB MENU 2 OPTION PAGE ===== -->
+    <div id="halaman2" style="display:none;">
+        <h2>MENU UTAMA</h2>
+        <button onclick="KePerhitungan()">Perhitungan Sederhana</button>
+        <button onclick="KeInformasi()">Informasi Iklim & Meteorologi</button>
+        <button onclick="kembaliKeAwal()">Kembali</button>
+    </div>
+
+     <!-- ===== HALAMAN 3: MENU PERHITUNGAN SEDERHANA ===== -->
+    <div id="halaman3" style="display:none;">
+        <h2>Perhitungan Angka</h2>
+        <p>Masukkan angka satu persatu yaa</p>
+
+        <input type="number" id="angka">
+        <button id="btntambah" onclick="tambah()">Tambah</button>
+
+        <p id="daftar"></p>
+        <p id="total"></p>
+
+        <button onclick="kembali()">Kembali</button>
+        <button onclick="restart()">Restart</button>
+    </div>
+
+  <!-- ===== HALAMAN 4: MENU INFORMASI IKLIM DAN METEOROLOGI ===== -->
+<div id="halaman4" style="display:none;">
+    
+    <h2 class="judul-iklim">Informasi Iklim & Meteorologi</h2>
+    <p class="subjudul-iklim">Yuk Klik dan Kepoin Informasi Dibawah</p>
+
+    <div class="iklim-container">
+
+        <!-- CARD 1 -->
+        <div class="iklim-card" onclick="toggleCard(this)">
+            <div class="iklim-header">
+                <h3>Apa Itu Iklim ?</h3>
+            </div>
+            <div class="iklim-content">
+                <div class="text-center">
+                    <img src="iklim.jpeg" class="rounded mx-auto d-block" alt="iklim">
+                </div>
+                Iklim adalah kondisi cuaca rata-rata untuk suatu lokasi tertentu dalam jangka waktu yang panjang, mulai dari beberapa bulan hingga ribuan atau jutaan tahun. WMO menggunakan periode 30 tahun untuk menentukan iklim rata-rata. 
+                <ul class="kotak-info">
+                    <li>1,55 derajat celcius : Suhu permukaan rata-rata global pada tahun 2024 adalah 1,55 ± 0,13 °C di atas rata-rata tahun 1850-1900.</li>
+                    <li>Tahun 2024 : Tahun terpanas dalam catatan pengamatan 175 tahun, mengalahkan rekor sebelumnya yang dibuat pada tahun sebelumnya.</li>
+                    <li>90% Lautan menyerap sekitar 90% energi dalam sistem iklim, menghangatkannya ke tingkat rekor pada tahun 2023.</li>
+                    <li>113 mm (4,4 inci) Pada tahun 2024, rata-rata permukaan laut global mencapai rekor tertinggi dalam catatan satelit (dari tahun 1993 hingga sekarang). </li>
+                </ul>
+            </div>
+        </div>
+    
+        <!-- CARD 2 -->
+        <div class="iklim-card" onclick="toggleCard(this)">
+            <div class="iklim-header">
+                <h3>Meteorologi Itu Apa?</h3>
+            </div>
+            <div class="iklim-content">
+                <div class="text-center">
+                    <img src="mete.png" class="rounded mx-auto d-block" alt="mete">
+                </div>
+                Apa yang terbayangkan jika teman-teman mendengar kata Meteorologi? Ilmu tentang meteor? Tentu saja bukan. Meteorologi adalah ilmu yang mempelajari tentang bumi dan gejala-gejalanya, yang terkait dengan komponen bumi yang berupa gas atau biasa disebut udara.
+                Seringkali kita bingung dan tidak menemukan alasan kenapa cuaca tiba-tiba berubah, dari panas menjadi hujan, atau kenapa turun salju, dsb. Hal ini yang akan teman-teman pelajari di program studi Meteorologi. Teman-teman tentunya mengetahui cuaca dan iklim dapat sangat berpengaruh bagi kehidupan manusia. Contohnya saja petani menentukan musim panen dengan melihat cuaca dan iklim, pengetahuan ini sudah diketahui oleh nenek moyang kita sejak lama. Namun, banyak yang tidak dapat menjelaskan hal tersebut secara ilmiah. Dengan adanya ilmu meteorologi, hal itu dapat dijelaskan secara logis. Gejala-gejala alam lainnya seperti puting beliung, angin topan, dsb juga akan dipelajari pada program studi Meteorologi. Tidak hanya mempelajari mengapa bencana alam tersebut terjadi, namun juga mempelajari apa yang dapat dilakukan oleh manusia untuk menanggulangi dan meminimalisir dampak dari bencana alam tersebut.
+                Lalu bagaimana keterkaitan ilmu meteorologi dengan ilmu-ilmu lainnya. Tentu saja banyak sekali, misalnya dengan ilmu Arsitektur. Dengan pengetahuan para ahli meteorologi, maka para arsitek di dapat mendesain bangunan-bangunan sesuai dengan kondisi iklimnya. Di Eropa sebagai contoh, karena sering terjadi salju bahkan badai, maka bangunan-bangunan atapnya dibuat dengan kemiringan yang besar agar salju yang tidak sempat menumpuk di atas tetapi cepat meluncur ke bawah. Contoh lainnya adalah desain rumah di Jepang. Ternyata penggunaaan bahan baku kayu sebagai bahan utama rumah-rumah di Jepang juga disesuaikan dengan kondisi iklim dan cuaca di sana. Karena sering terjadi gempa, maka material terbaik yang dapat digunakan adalah kayu, karena kayu cenderung akan lebih lentur.
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="iklim-card" onclick="toggleCard(this)">
+            <div class="iklim-header">
+                <h3>Angin</h3>
+            </div>
+            <div class="iklim-content">
+                Angin adalah gerakan udara dari daerah bertekanan tinggi ke tekanan rendah.
+                Penyebab utama angin yaitu:
+                <ul>
+                    <li>Perbedaan tekanan udara</li>
+                    <li>Pemanasan matahari yang tidak merata</li>
+                    <li>Rotasi bumi (Efek Coriolis)</li>
+                </ul>
+                Angin memengaruhi gelombang laut, cuaca harian, dan pola hujan.
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="iklim-card" onclick="toggleCard(this)">
+            <div class="iklim-header">
+                <h3>Letak Geografis</h3>
+            </div>
+            <div class="iklim-content">
+                Letak geografis menentukan tipe iklim suatu wilayah.
+                Contohnya:
+                <ul>
+                    <li>Wilayah tropis → suhu hangat, hujan tinggi</li>
+                    <li>Wilayah subtropis → empat musim</li>
+                    <li>Wilayah kutub → sangat dingin</li>
+                </ul>
+                Indonesia berada di daerah khatulistiwa → iklim tropis basah, dua musim (hujan & kemarau).
+            </div>
+        </div>
+
+    </div>
+
+    <button class="btn-iklim" onclick="kembaliMenu()">Kembali</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

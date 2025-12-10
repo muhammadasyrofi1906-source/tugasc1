@@ -1,0 +1,164 @@
+/* ====== GLOBAL STYLE ====== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* ====== HALAMAN WRAPPER ====== */
+#halaman1, #halaman2, #halaman3, #halaman4 {
+    width: 90%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    animation: fadeSlide 0.5s ease;
+}
+
+@keyframes fadeSlide {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* ====== CENTER TEXT ====== */
+#halaman1 h1, #halaman2 h2, #halaman3 h2, #halaman4 h2 {
+    text-align: center;
+}
+
+/* ====== TOMBOL UNIVERSAL ====== */
+button {
+    background: #1976d2;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    margin: 10px 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+button:hover {
+    background: #0f5db8;
+    transform: translateY(-2px);
+}
+
+/* ====== HALAMAN 1 (WELCOME) ====== */
+#halaman1 {
+    text-align: center;
+}
+
+#halaman1 p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* ====== HALAMAN 2 (MENU UTAMA) ====== */
+#halaman2 button {
+    width: 100%;
+    font-size: 17px;
+    margin-top: 15px;
+    padding: 14px;
+}
+
+/* ====== HALAMAN 3 (PERHITUNGAN) ====== */
+#halaman3 input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+#daftar {
+    background: #e9f2ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+#total {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #1976d2;
+    font-weight: bold;
+}
+
+/* ====== HALAMAN 4 SUDAH ADA TAPI DITINGKATKAN SEDIKIT ====== */
+
+/* Card container */
+.iklim-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+/* Card */
+.iklim-card {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.iklim-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px rgba(0,0,0,0.2);
+}
+
+/* Card header */
+.iklim-header h3 {
+    color: #1565c0;
+    margin: 0;
+}
+
+/* Card content */
+.iklim-content {
+    display: none;
+    margin-top: 12px;
+    line-height: 1.6;
+    animation: fadeIn 0.4s ease;
+}
+
+.kotak-info li {
+    border: 1px solid #64b5f6;
+    padding: 12px;
+    border-radius: 10px;
+    background: #e3f2fd;
+    margin: 8px 0;
+}
+
+/* Center image fix */
+img {
+    max-width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(5px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.iklim-content {
+    text-align: justify;
+}
+
+.iklim-content img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
